@@ -1,0 +1,10 @@
+streamlit==1.67.0
+numpy==2.2.6
+pandas==3.1.2
+opencv-python-headless==4.11.0.86
+onnxruntime==1.32.0
+folium==1.0.0
+streamlit-folium==0.28.1
+pillow==13.0.0
+pytest==9.2.0
+ruff==0.17.6

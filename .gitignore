@@ -1,0 +1,33 @@
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Model weights & large media (never commit weights or datasets)
+*.onnx
+*.pt
+*.pth
+*.bin
+*.tflite
+*.safetensors
+models/
+weights/
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar.gz
